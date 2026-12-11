@@ -12,10 +12,9 @@ Modern Quran app for Android with a real **Mushaf page view**, smooth gestures, 
 
 ### 🏠 Home & Statistics — الرئيسية والإحصائيات
 <p align="center">
-  <img src="screenshots/01-home.jpg" width="24%" />
-  <img src="screenshots/02-home-goal.jpg" width="24%" />
-  <img src="screenshots/13-stats.jpg" width="24%" />
-  <img src="screenshots/14-stats-activity.jpg" width="24%" />
+  <img src="screenshots/01-home.jpg" width="32%" />
+  <img src="screenshots/13-stats.jpg" width="32%" />
+  <img src="screenshots/14-stats-activity.jpg" width="32%" />
 </p>
 
 ### 📖 Reading ayah by ayah — القراءة آية بآية
@@ -43,7 +42,6 @@ Modern Quran app for Android with a real **Mushaf page view**, smooth gestures, 
 <p align="center"><img src="screenshots/20-themes-gallery.jpg" width="95%" /></p>
 <p align="center">
   <img src="screenshots/18-themes-store.jpg" width="30%" />
-  <img src="screenshots/19-themes-list.jpg" width="30%" />
 </p>
 
 ### ⚙️ Settings — الإعدادات
