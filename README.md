@@ -10,14 +10,48 @@ Modern Quran app for Android with a real **Mushaf page view**, smooth gestures, 
 
 ## 📸 Screenshots / لقطات الشاشة
 
+### 🏠 Home & Statistics — الرئيسية والإحصائيات
 <p align="center">
-  <img src="screenshots/1-home.jpg" width="23%" alt="Home" />
-  <img src="screenshots/2-reading.jpg" width="23%" alt="Reading" />
-  <img src="screenshots/3-stats.jpg" width="23%" alt="Statistics" />
-  <img src="screenshots/4-settings.jpg" width="23%" alt="Settings" />
+  <img src="screenshots/01-home.jpg" width="24%" />
+  <img src="screenshots/02-home-goal.jpg" width="24%" />
+  <img src="screenshots/13-stats.jpg" width="24%" />
+  <img src="screenshots/14-stats-activity.jpg" width="24%" />
 </p>
 
-<p align="center"><sub>Home · Reading · Statistics · Settings — الرئيسية · القراءة · الإحصائيات · الإعدادات</sub></p>
+### 📖 Reading ayah by ayah — القراءة آية بآية
+<p align="center">
+  <img src="screenshots/03-reading-ayah.jpg" width="19%" />
+  <img src="screenshots/04-reading-controls.jpg" width="19%" />
+  <img src="screenshots/05-tafsir.jpg" width="19%" />
+  <img src="screenshots/06-audio-source.jpg" width="19%" />
+  <img src="screenshots/07-focus-mode.jpg" width="19%" />
+</p>
+
+*Ayah view, controls, tafsir, audio source (stream or download) and focus mode.*
+*عرض الآيات، أزرار التحكم، التفسير، مصدر التلاوة (بث أو تحميل)، ووضع التركيز.*
+
+### 📜 Mushaf pages (Hafs & Warsh) — المصحف بالصفحات (حفص وورش)
+<p align="center">
+  <img src="screenshots/08-read-mode-dialog.jpg" width="19%" />
+  <img src="screenshots/09-mushaf-hafs.jpg" width="19%" />
+  <img src="screenshots/10-mushaf-menu.jpg" width="19%" />
+  <img src="screenshots/11-mushaf-surah-list.jpg" width="19%" />
+  <img src="screenshots/12-mushaf-warsh.jpg" width="19%" />
+</p>
+
+### 🎨 Themes — الثيمات
+<p align="center"><img src="screenshots/20-themes-gallery.jpg" width="95%" /></p>
+<p align="center">
+  <img src="screenshots/18-themes-store.jpg" width="30%" />
+  <img src="screenshots/19-themes-list.jpg" width="30%" />
+</p>
+
+### ⚙️ Settings — الإعدادات
+<p align="center">
+  <img src="screenshots/15-settings-appearance.jpg" width="30%" />
+  <img src="screenshots/16-settings-goal-reminder.jpg" width="30%" />
+  <img src="screenshots/17-about.jpg" width="30%" />
+</p>
 
 ---
 
