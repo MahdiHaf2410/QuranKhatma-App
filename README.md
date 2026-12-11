@@ -8,6 +8,21 @@ Modern Quran app for Android with a real **Mushaf page view**, smooth gestures, 
 
 ---
 
+## 📸 Screenshots / لقطات الشاشة
+
+<p align="center">
+  <img src="screenshots/1-home.jpg" width="23%" alt="Home" />
+  <img src="screenshots/2-reading.jpg" width="23%" alt="Reading" />
+  <img src="screenshots/3-premium.jpg" width="23%" alt="Premium" />
+  <img src="screenshots/4-settings.jpg" width="23%" alt="Settings" />
+</p>
+
+<p align="center"><sub>Home · Reading · Premium · Settings — الرئيسية · القراءة · Premium · الإعدادات<br/>
+Previews taken from the Flutter version of the app; the Android APK includes more features (Mushaf pages, tafsir, themes...).<br/>
+اللقطات من نسخة Flutter؛ نسخة الأندرويد (APK) فيها مميزات أكثر (المصحف بالصفحات، التفسير، الثيمات...).</sub></p>
+
+---
+
 ## English
 
 ### Features
